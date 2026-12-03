@@ -1474,8 +1474,8 @@
      ],
      "coinList": [
       {
-       "operatorType": "ADD",
-       "scale": 5,
+       "operatorType": "SUB",
+       "scale": 8,
        "actionIndex": 1,
        "abilityScriptList": [
         {
@@ -1514,8 +1514,8 @@
        ]
       },
       {
-       "operatorType": "ADD",
-       "scale": 5,
+       "operatorType": "SUB",
+       "scale": 8,
        "actionIndex": 2,
        "abilityScriptList": [
         {
@@ -1557,7 +1557,7 @@
        ]
       },
       {
-       "operatorType": "ADD",
+       "operatorType": "SUB",
        "scale": 8,
        "actionIndex": 3,
        "abilityScriptList": [
