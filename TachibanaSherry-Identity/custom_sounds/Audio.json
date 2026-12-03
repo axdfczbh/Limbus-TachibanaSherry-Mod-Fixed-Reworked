@@ -76,6 +76,69 @@
       "stream": false,
       "volume": 1.0,
       "soundType": "Voice"
+    },
+    {
+      "name": "SherryPlayVoiceNormalS3",
+      "file": "SFX/Sherry/NormalS3.wav",
+      "stream": false,
+      "volume": 1.0,
+      "soundType": "Voice"
+    },
+    {
+      "name": "SherryPlayVoiceWitchS1",
+      "file": "SFX/Sherry/WitchS1.wav",
+      "stream": false,
+      "volume": 1.0,
+      "soundType": "Voice"
+    },
+    {
+      "name": "SherryPlayVoiceWitchS2",
+      "file": "SFX/Sherry/WitchS2.wav",
+      "stream": false,
+      "volume": 1.0,
+      "soundType": "Voice"
+    },
+    {
+      "name": "SherryPlayVoiceWitchS3",
+      "file": "SFX/Sherry/WitchS3.wav",
+      "stream": false,
+      "volume": 1.0,
+      "soundType": "Voice"
+    },
+    {
+      "name": "SherryPlayVoiceWitchCounter",
+      "file": "SFX/Sherry/WitchCounter.wav",
+      "stream": false,
+      "volume": 1.0,
+      "soundType": "Voice"
+    },
+    {
+      "name": "SherryPlayVoiceEnlightenS1",
+      "file": "SFX/Sherry/EnlightenS1.wav",
+      "stream": false,
+      "volume": 1.0,
+      "soundType": "Voice"
+    },
+    {
+      "name": "SherryPlayVoiceEnlightenS2",
+      "file": "SFX/Sherry/EnlightenS2.wav",
+      "stream": false,
+      "volume": 1.0,
+      "soundType": "Voice"
+    },
+    {
+      "name": "SherryPlayVoiceEnlightenS3",
+      "file": "SFX/Sherry/EnlightenS3.wav",
+      "stream": false,
+      "volume": 1.0,
+      "soundType": "Voice"
+    },
+    {
+      "name": "SherryPlayVoiceEnlightenCounter",
+      "file": "SFX/Sherry/EnlightenCounter.wav",
+      "stream": false,
+      "volume": 1.0,
+      "soundType": "Voice"
     }
   ]
 }

@@ -1,0 +1,6 @@
+{
+  "modName": "TachibanaSherry-Identity",
+  "dependenciesList": [
+    "WitchIslandShared"
+  ]
+}

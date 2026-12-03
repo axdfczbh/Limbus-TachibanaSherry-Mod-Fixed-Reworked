@@ -1,0 +1,106 @@
+{
+  "list": [
+    {
+      "id": 1,
+      "updatedDate": 20261130,
+      "appearance": "10201_Faust_BaseAppearance",
+      "unitKeywordList": [
+        "BASE_APPEARANCE",
+        "SMALL"
+      ],
+      "associationList": [
+        "LIMBUS_COMPANY",
+        "LIMBUS_COMPANY_LCB"
+      ],
+      "skillKeywordList": [],
+      "characterId": 2,
+      "panicType": 9999,
+      "season": 0,
+      "defenseSkillIDList": [],
+      "panicSkillOnErosion": 1000104,
+      "slotWeightConditionList": [
+        "Default1"
+      ],
+      "rank": 3,
+      "hp": {
+        "defaultStat": 84,
+        "incrementByLevel": 2.9
+      },
+      "defCorrection": 1,
+      "minSpeedList": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "maxSpeedList": [
+        3,
+        3,
+        4,
+        4
+      ],
+      "uniqueAttribute": "CRIMSON",
+      "mentalConditionInfo": {
+        "add": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnWinDuelAsParryingCountMultiply10AndPlus20Percent"
+              },
+              {
+                "conditionID": "OnKillEnemyAsLevelRatioMultiply10"
+              },
+              {
+                "conditionID": "OnKillEnemyByOtherAllyAsLevelRatioMultiply5"
+              }
+            ]
+          }
+        ],
+        "min": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnDieAllyAsLevelRatio10"
+              }
+            ]
+          }
+        ]
+      },
+      "breakSection": {
+        "sectionList": [
+          60,
+          30,
+          15
+        ]
+      },
+      "resistInfo": {
+        "atkResistList": [
+          {
+            "type": "SLASH",
+            "value": 2
+          },
+          {
+            "type": "PENETRATE",
+            "value": 0.5
+          },
+          {
+            "type": "HIT",
+            "value": 1
+          }
+        ]
+      },
+      "attributeList": [],
+      "_lcw": {
+        "by": "LCW",
+        "v": 1,
+        "kind": "personality",
+        "mod": "TachibanaSherry-Identity",
+        "id": "1",
+        "firstAt": "2026-11-30T03:08:48.192Z",
+        "at": "2026-11-30T03:08:48.192Z"
+      }
+    }
+  ]
+}

@@ -1,44 +1,329 @@
 {
-  "WitchFactor": {
-    "id": "WitchFactor",
-    "name": "魔女因子",
-    "desc": "- 最大层数：100\n- 每有1层本效果，造成的伤害+0.5%（最多50%）",
-    "summary": "层数越高，造成的伤害越高",
-    "flavor": ""
-  },
   "Witchization-TachibanaSherry": {
     "id": "Witchization-TachibanaSherry",
     "name": "魔女化-橘雪莉",
-    "desc": "- 最大层数：100\n- 回合开始时，降低（本效果层数/5）点理智（最多10点）\n- 回合结束时，使本效果层数+1；每有10层魔女因子，额外使本效果层数+1\n- 自身理智值不会高于0点\n- 将自身的基础物理抗性全部设为0.5\n- 回合开始时，获得（本效果层数/10）层强壮与忍耐（最多3层）",
+    "desc": "- 最大层数：100\n- 回合开始时，降低（本效果层数/5）点理智（最多10点）\n- 回合结束时，使本效果层数+1；每有10层魔女因子，额外使本效果层数+1\n- 自身理智值不会高于0点\n- 回合开始时，获得（本效果层数/10）层强壮与忍耐（最多3层）",
     "summary": "随着魔女化加深，失去理智并获得强化",
     "flavor": ""
   },
   "Might": {
     "id": "Might",
     "name": "力",
-    "desc": "- 最大层数：20\n- 特殊充能\n- 本效果强度与层数的增减同样受普通充能效果影响\n- 每有1级本效果强度，造成的伤害+2%（最多20%）",
+    "desc": "- 最大层数：20\n- 特殊充能\n- 本效果强度与层数的增减同样受普通充能效果影响\n- 每有1级本效果强度，造成的伤害+2%（最多40%）",
     "summary": "能够提高伤害的特殊充能",
     "flavor": ""
   },
   "MonstrousMight": {
     "id": "MonstrousMight",
     "name": "怪力",
-    "desc": "- 最大层数：20\n- 特殊充能\n- 本效果强度与层数的增减同样受普通充能效果影响\n- 回合开始时，每有15层魔女因子，获得1层攻击等级提升（最多4层）\n- 每有1级本效果强度，造成的伤害+4%（最多40%）\n- 自身的基础攻击技能与守备技能命中时，追加（当前技能威力/2）的固定伤害",
+    "desc": "- 最大层数：20\n- 特殊充能\n- 本效果强度与层数的增减同样受普通充能效果影响\n- 每层使自身造成的伤害 +2%（最多 +10%）\n- 魔女化状态下，另有每层 +2%（最多 +40%）的额外加成\n- 拥有[MonstrousMight]时，自身技能命中后追加相当于该技能实际造成伤害 50% 的固定伤害（不吃敌方抗性）",
     "summary": "能够大幅提高伤害的特殊充能",
     "flavor": ""
   },
   "PainInhibition": {
     "id": "PainInhibition",
     "name": "痛觉阻断",
-    "desc": "- 最大层数：2\n- 受到致命伤害时，不会使生命值低于1\n- 回合结束时，本效果层数-1\n- 本效果解除时，使该单位立刻阵亡",
+    "desc": "- 最大层数：2\n- 受到致命伤害时，不会使生命值低于1\n- 回合结束时，本效果层数-1\n- 效果结束后，不再提供致命伤害保护",
     "summary": "效果解除前不会因致命伤害阵亡",
+    "flavor": ""
+  },
+  "WitchDamage": {
+    "id": "WitchDamage",
+    "name": "魔女化·伤害强化",
+    "desc": "- 造成的伤害 +50%\n- 不占[AttackDmgUp]的 10 层上限",
+    "summary": "魔女化带来的持续增伤",
+    "flavor": ""
+  },
+  "Enlighten": {
+    "id": "Enlighten",
+    "name": "觉悟-橘雪莉",
+    "desc": "- 本效果整场战斗持续\n- 回合开始时，获得 2 层[Enhancement]与 2 层[Endurance]",
+    "summary": "觉悟-橘雪莉",
+    "flavor": ""
+  },
+  "Enlightenment": {
+    "id": "Enlightenment",
+    "name": "觉悟",
+    "desc": "- 本效果整场战斗持续\n- 回合开始时，获得 2 层[Protection]与 1 层[Enhancement]\n- 自身理智值不会低于 10 点",
+    "summary": "觉悟",
+    "flavor": ""
+  },
+  "EnlightenmentProc": {
+    "id": "EnlightenmentProc",
+    "name": "觉悟的过程",
+    "desc": "- 本效果整场战斗持续\n- 回合开始时，获得 4 层[Protection]、5 层[Enhancement]与 5 层[AttackDmgUp]\n- 自身理智值不会低于 20 点\n- 理智值达到 40 时，本效果变为[Resolve]",
+    "summary": "觉悟的过程",
+    "flavor": ""
+  },
+  "Resolve": {
+    "id": "Resolve",
+    "name": "迈向未来的决心",
+    "desc": "- 本效果整场战斗持续\n- 回合开始时，获得 4 层[Protection]、2 层[Enhancement]、5 层[AttackDmgUp]与 6 层[AttackUp]\n- 自身理智值不会低于 40 点",
+    "summary": "迈向未来的决心",
+    "flavor": ""
+  },
+  "Heart": {
+    "id": "Heart",
+    "name": "心-橘雪梨",
+    "desc": "- 本效果整场战斗持续\n- 获得时清除自身负面状态并回满血量（增益保留）\n- 硬币威力 +2\n- 受到的伤害 -35%\n- 最大/最小速度 +4\n- 攻击时，自身速度每高于目标 1 点，额外造成该次伤害 10% 的固定伤害\n- 不会获得[Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking]（免疫烧伤 / 流血 / 震颤 / 破裂 / 沉沦）",
+    "summary": "心-橘雪梨",
+    "flavor": ""
+  },
+  "Insight": {
+    "id": "Insight",
+    "name": "看破",
+    "desc": "- 上限 5 层；回合结束时层数 -1\n- 层数不影响强度，1 层即满效果\n- 将目标的物理抗性改写：低于 100% 的提高到 100%，等于 100% 的提高到 120%，高于 100% 的不变\n- [Insight] 层数归零时，把目标的抗性写回原值",
+    "summary": "看破",
+    "flavor": ""
+  },
+  "InsightEffect": {
+    "id": "InsightEffect",
+    "name": "看破(生效)",
+    "desc": "- 由[Insight]维持，层数固定为 1\n- 仅作标记，具体效果见[Insight]（目标物理抗性改写）",
+    "summary": "看破(生效)",
+    "flavor": ""
+  },
+  "SherryGrudge": {
+    "id": "SherryGrudge",
+    "name": "怨念-橘雪莉",
+    "desc": "- 本效果整场战斗持续\n- 回合开始时，理智值 -5\n- 回合开始时，获得 5 层[AttackDmgUp]\n- 由「魔女化 - 橘雪莉」的首次效果获得（理智首次低于 -20 时）\n- 理智值上限锁定在 -20（不会高于 -20，最低 -40）",
+    "summary": "怨念-橘雪莉",
+    "flavor": ""
+  },
+  "AttackDmgUp": {
+    "id": "AttackDmgUp",
+    "name": "伤害强化",
+    "desc": "一回合内基于本效果层数增加技能造成的伤害。（最多10层）",
+    "summary": "伤害强化",
+    "flavor": ""
+  },
+  "AttackUp": {
+    "id": "AttackUp",
+    "name": "攻击等级提升",
+    "desc": "一回合内基于本效果层数增加攻击等级。",
+    "summary": "攻击等级提升",
+    "flavor": ""
+  },
+  "Charge": {
+    "id": "Charge",
+    "name": "充能",
+    "desc": "特定技能发动附加效果所需的资源。最多叠加至20层。回合结束时，本效果的层数减少1层。",
+    "summary": "充能",
+    "flavor": ""
+  },
+  "ChargeForceField": {
+    "id": "ChargeForceField",
+    "name": "充能力场",
+    "desc": "- 获得（层数×3）点护盾\n- 若失去（层数×3）点护盾，则消耗1层\n- 回合结束时，获得层数相当的充能并解除本效果",
+    "summary": "充能力场",
+    "flavor": ""
+  },
+  "Combustion": {
+    "id": "Combustion",
+    "name": "烧伤",
+    "desc": "回合结束时，受到数值等同于本效果强度的固定伤害。\n回合结束后，本效果层数减少1层。",
+    "summary": "烧伤",
+    "flavor": ""
+  },
+  "Endurance": {
+    "id": "Endurance",
+    "name": "忍耐",
+    "desc": "一回合内守备技能的最终威力增加等同于本效果层数的数值。",
+    "summary": "忍耐",
+    "flavor": ""
+  },
+  "Enhancement": {
+    "id": "Enhancement",
+    "name": "强壮",
+    "desc": "一回合内攻击技能的最终威力增加等同于本效果层数的数值。",
+    "summary": "强壮",
+    "flavor": ""
+  },
+  "ParryingResultUp": {
+    "id": "ParryingResultUp",
+    "name": "拼点威力提升",
+    "desc": "一回合内基于本效果层数增加拼点威力。",
+    "summary": "拼点威力提升",
+    "flavor": ""
+  },
+  "Protection": {
+    "id": "Protection",
+    "name": "守护",
+    "desc": "一回合内基于本效果层数减少受到来自技能的伤害。（最多10层）",
+    "summary": "守护",
+    "flavor": ""
+  },
+  "Burst": {
+    "id": "Burst",
+    "name": "破裂",
+    "desc": "受到攻击时，附加数值等同于本效果强度的固定伤害。 / 效果生效后，本效果的层数减少1层。",
+    "summary": "破裂",
+    "flavor": ""
+  },
+  "CantIdentify": {
+    "id": "CantIdentify",
+    "name": "无差别",
+    "desc": "无法辨认敌我。",
+    "summary": "无差别",
+    "flavor": ""
+  },
+  "ExtractCoin": {
+    "id": "ExtractCoin",
+    "name": "抽取硬币",
+    "desc": "本效果会抽取硬币。",
+    "summary": "抽取硬币",
+    "flavor": ""
+  },
+  "Laceration": {
+    "id": "Laceration",
+    "name": "流血",
+    "desc": "掷出攻击技能硬币时，受到数值等同于本效果强度的固定伤害。 / 效果生效后，本效果的层数减少1层。",
+    "summary": "流血",
+    "flavor": ""
+  },
+  "Paralysis": {
+    "id": "Paralysis",
+    "name": "麻痹",
+    "desc": "一回合内使硬币的变动值固定为0。每层影响1枚硬币。",
+    "summary": "麻痹",
     "flavor": ""
   },
   "Rebuttal": {
     "id": "Rebuttal",
     "name": "反驳",
-    "desc": "- 最大层数：5\n- 强化二阶堂希罗对持有者使用的技能；相关被动可无视速度与持有者拼点或改变其技能目标\n- 回合结束时，本效果层数-1",
-    "summary": "二阶堂希罗与橘雪莉共用的反驳标记",
+    "desc": "带有本效果的单位可被无视速度拼点或改变目标。",
+    "summary": "反驳",
+    "flavor": ""
+  },
+  "SherryWitchFactor": {
+    "id": "SherryWitchFactor",
+    "name": "魔女因子",
+    "desc": "每层使造成的伤害+0.5%。",
+    "summary": "魔女因子",
+    "flavor": ""
+  },
+  "Sinking": {
+    "id": "Sinking",
+    "name": "沉沦",
+    "desc": "受到攻击时，失去数值等同于本效果强度的固定理智值点数(未带有理智值的目标则受到忧郁伤害)。 / 效果生效后，本效果的层数减少1层。",
+    "summary": "沉沦",
+    "flavor": ""
+  },
+  "SuperCoin": {
+    "id": "SuperCoin",
+    "name": "超级硬币",
+    "desc": "本硬币为超级硬币。",
+    "summary": "超级硬币",
+    "flavor": ""
+  },
+  "Talisman": {
+    "id": "Talisman",
+    "name": "符咒",
+    "desc": "可被消耗的符咒层数。",
+    "summary": "符咒",
+    "flavor": ""
+  },
+  "Vulnerable": {
+    "id": "Vulnerable",
+    "name": "易损",
+    "desc": "一回合内基于本效果层数增加受到来自技能的伤害。(最多10层)",
+    "summary": "易损",
+    "flavor": ""
+  },
+  "WitchFactor": {
+    "id": "WitchFactor",
+    "name": "魔女因子",
+    "desc": "每层使造成的伤害+0.5%。",
+    "summary": "魔女因子",
+    "flavor": ""
+  },
+  "Vibration": {
+    "id": "Vibration",
+    "name": "震颤",
+    "desc": "- 目标陷入混乱时引爆，按强度与层数结算伤害\n- 引爆后层数减少",
+    "summary": "混乱时引爆的震荡",
+    "flavor": ""
+  },
+  "VibrationBleeding": {
+    "id": "VibrationBleeding",
+    "name": "震颤-大出血",
+    "desc": "由[Vibration]振幅转换而来",
+    "summary": "震颤-大出血",
+    "flavor": ""
+  },
+  "WhenUse": {
+    "id": "WhenUse",
+    "name": "使用时",
+    "desc": "技能使用时",
+    "summary": "使用时",
+    "flavor": ""
+  },
+  "OnSucceedAttack": {
+    "id": "OnSucceedAttack",
+    "name": "命中时",
+    "desc": "硬币命中时",
+    "summary": "命中时",
+    "flavor": ""
+  },
+  "OnStartCoin": {
+    "id": "OnStartCoin",
+    "name": "硬币投掷开始时",
+    "desc": "硬币开始投掷时",
+    "summary": "硬币投掷开始时",
+    "flavor": ""
+  },
+  "StartBattle": {
+    "id": "StartBattle",
+    "name": "战斗开始时",
+    "desc": "战斗开始时",
+    "summary": "战斗开始时",
+    "flavor": ""
+  },
+  "RoundStart": {
+    "id": "RoundStart",
+    "name": "回合开始时",
+    "desc": "回合开始时",
+    "summary": "回合开始时",
+    "flavor": ""
+  },
+  "Stagger": {
+    "id": "Stagger",
+    "name": "混乱",
+    "desc": "混乱状态",
+    "summary": "混乱",
+    "flavor": ""
+  },
+  "VibrationExplosion": {
+    "id": "VibrationExplosion",
+    "name": "震颤引爆",
+    "desc": "引爆目标身上的[Vibration]，按层数结算伤害",
+    "summary": "震颤引爆",
+    "flavor": ""
+  },
+  "Switch_Vibration": {
+    "id": "Switch_Vibration",
+    "name": "振幅转换",
+    "desc": "把[Vibration]转换为别的震颤类型",
+    "summary": "振幅转换",
+    "flavor": ""
+  },
+  "VibrationIgnition": {
+    "id": "VibrationIgnition",
+    "name": "震颤-灼热",
+    "desc": "震颤的一种转换类型",
+    "summary": "震颤-灼热",
+    "flavor": ""
+  },
+  "GoldenLeatherEnhance": {
+    "id": "GoldenLeatherEnhance",
+    "name": "觉悟之光",
+    "desc": "觉悟形态的视觉特效，无数值效果"
+  },
+  "WinDuel": {
+    "id": "WinDuel",
+    "name": "拼点胜利后",
+    "desc": "拼点胜利后",
+    "summary": "拼点胜利后",
     "flavor": ""
   }
 }
